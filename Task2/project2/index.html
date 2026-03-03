@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Fira Sans", Ubuntu, Oxygen, "Oxygen Sans", Cantarell, "Droid Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Lucida Grande", Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            background-color: #ffffff;
+            color: #191919;
+        }
+
+        .logo-header {
+            padding: 30px;
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-text {
+            color: #0a66c2;
+            font-size: 26px;
+            font-weight: bold;
+            letter-spacing: -1px;
+        }
+
+        .logo-icon {
+            background: #0a66c2;
+            color: white;
+            font-size: 25px;
+            font-weight: bold;
+            padding: 0 4px;
+            border-radius: 4px;
+            margin-left: 2px;
+        }
+
+        main {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            flex: 1;
+            padding-top: 10px;
+        }
+
+        .login-box {
+            width: 350px;
+            text-align: left;
+        }
+
+        .login-box h1 {
+            font-size: 32px;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .login-box > p {
+            font-size: 14px;
+            color: #191919;
+            margin-bottom: 25px;
+        }
+
+        .input-group {
+            margin-bottom: 15px;
+            position: relative;
+        }
+
+        .input-field {
+            width: 100%;
+            height: 48px;
+            padding: 10px 15px;
+            font-size: 16px;
+            border: 1px solid #00000099;
+            border-radius: 4px;
+            outline: none;
+            transition: all 0.2s;
+        }
+
+        .input-field:focus {
+            border: 2px solid #0a66c2;
+            padding: 9px 14px; 
+        }
+
+        .show-btn {
+            position: absolute;
+            right: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            color: #0a66c2;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .show-btn:hover {
+            text-decoration: underline;
+            background: #eaf3fb;
+            border-radius: 5px;
+            padding: 4px 6px;
+            right: 9px;
+        }
+
+
+        .forgot-link {
+            color: #0a66c2;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            display: inline-block;
+            margin-bottom: 25px;
+            margin-top: 5px;
+        }
+
+        .forgot-link:hover {
+            text-decoration: underline;
+        }
+
+
+        .sign-in-btn {
+            width: 100%;
+            height: 52px;
+            border-radius: 26px;
+            background-color: #0a66c2;
+            color: white;
+            font-size: 16px;
+            font-weight: 600;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .sign-in-btn:hover {
+            background-color: #004182;
+        }
+
+        .divider {
+            display: flex;
+            align-items: center;
+            margin: 20px 0;
+            color: #5d5d5d;
+            font-size: 14px;
+        }
+
+        .divider::before, .divider::after {
+            content: '';
+            flex: 1;
+            border-bottom: 1px solid #dcdcdc;
+        }
+
+        .divider::before {
+            margin-right: 15px;
+        }
+
+        .divider::after {
+            margin-left: 15px;
+        }
+
+        .apple-btn {
+            width: 100%;
+            height: 50px;
+            border-radius: 25px;
+            background-color: white;
+            color: #434343;
+            font-size: 16px;
+            font-weight: bold;
+            border: 1px solid #00000099;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            transition: background-color 0.2s, box-shadow 0.2s, border-width 0.2s;
+        }
+
+        .apple-btn:hover {
+            background-color: #00000010;
+            border: 2px solid #00000099;
+        }
+
+        .apple-btn svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        .signup-section {
+            text-align: center;
+            margin-top: 50px;
+            font-size: 15px;
+            color: #191919;
+        }
+
+        .signup-section a {
+            color: #0a66c2;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .signup-section a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header class="logo-header">
+        <span class="logo-text">Linked</span><span class="logo-icon">in</span>
+    </header>
+
+    <main>
+        <div class="login-box">
+            <h1>Sign in</h1>
+            <p>Stay updated on your professional world</p>
+
+            <form action="">
+                <div class="input-group">
+                    <input type="text" name="email" id="email" placeholder="Email or Phone" class="input-field" required>
+                </div>
+
+                <div class="input-group">
+                    <input type="password" name="password" id="password" placeholder="Password" class="input-field" required>
+                    <button type="button" class="show-btn">show</button>
+                </div>
+
+                <a href="#" class="forgot-link">Forgot password?</a>
+
+                <button type="submit" class="sign-in-btn">Sign in</button>
+            </form>
+
+            <div class="divider">or</div>
+
+            <button class="apple-btn">
+                <svg focusable="false" aria-hidden="true" viewBox="0 0 24 24" fill="black">
+                    <path d="M16.36 12.36c0-2.28 1.86-3.4 1.94-3.46-1.06-1.54-2.7-1.78-3.3-1.82-1.42-.14-2.76.84-3.48.84-.7 0-1.82-.82-3-1.02-2.12-.2-4.06 1.2-5.14 3.08-2.2 3.8-.56 9.4 1.58 12.5.64.92 1.38 1.94 2.38 1.9 1 0 1.38-.6 2.58-.6s1.54.6 2.58.6 1.7-.94 2.34-1.88c.74-1.08 1.04-2.12 1.06-2.18-.04-.02-2.06-.78-2.06-2.6.02-1.98 1.62-2.92 1.7-2.96-.94-1.38-2.4-1.58-2.92-1.62zM15.48 5.7c.56-.68.94-1.62.84-2.56-.8.04-1.78.54-2.36 1.22-.52.6-.96 1.56-.84 2.48.9.06 1.8-.4 2.36-1.14z"/>
+                </svg>
+                Sign in with Apple
+            </button> 
+
+            <div class="signup-section">
+                New to LinkedIn? <a href="#">Join now</a>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(to right bottom, #6cdfc5, #53c5a6);
+}
+.login-box {
+    background-color: white;
+    width: 450px;
+    padding: 60px 50px;
+    border-radius: 5px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+h2 {
+    color: #1a8f81;
+    font-size: 32px;
+    font-weight: normal;
+    margin-bottom: 40px;
+}
+.input-group {
+    margin-bottom: 25px;
+    text-align: left;
+}
+input[type="text"], input[type="password"] {
+    width: 100%;
+    padding: 15px 15px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    font-size: 15px;
+    color: #555;
+    outline: none;
+}
+.checkbox-group {
+    text-align: left;
+    margin-bottom: 30px;
+    color: #555;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+}
+.checkbox-group input {
+    margin-right: 8px;
+    width: 16px;
+    height: 16px;
+}
+.btn {
+    background-color: #138575;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 30px;
+}
+.links {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.8;
+}
+.links a {
+    color: #1a8f81;
+    text-decoration: none;
+}
+</style>
+</head>
+<body>
+    <div class="login-box">
+        <h2>Login</h2>
+        <div class="input-group">
+            <input type="text" placeholder="Email">
+        </div>
+        <div class="input-group">
+            <input type="password" placeholder="Password">
+        </div>
+        <div class="checkbox-group">
+            <input type="checkbox" id="show-pass">
+            <label for="show-pass">Show Password</label>
+        </div>
+        <button class="btn">SIGN IN</button>
+        <div class="links">
+            Forgot <a href="#">Username</a> / <a href="#">Password</a>?<br>
+            Don't have an account? <a href="#">Sign up</a>
+        </div>
+    </div>
+</body>
+</html>
